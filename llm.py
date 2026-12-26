@@ -1,7 +1,7 @@
 import os
 from dotenv import load_dotenv
 from openai import OpenAI
-
+from prompt import SYSTEM_PROMPT
 
 load_dotenv()
 
@@ -22,11 +22,12 @@ def ask_llm(question):
     response = client.responses.create(
         model=deployment_name,
         input=question,
+        instructions=SYSTEM_PROMPT,
     )
     return response.output_text
 
 if __name__ == "__main__":
-    question = "What is the capital of France?"
+    question = "¿Qué entidad gastó más?"
     answer = ask_llm(question)
     print(f"Question: {question}")
     print(f"Answer: {answer}")
