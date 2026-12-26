@@ -1,7 +1,7 @@
 import os
 from dotenv import load_dotenv
 from openai import OpenAI
-from prompt import SYSTEM_PROMPT
+from prompt import SYSTEM_PROMPT, ANSWER_PROMPT
 
 load_dotenv()
 
@@ -18,16 +18,16 @@ client = OpenAI(
     api_key=api_key
 )
     
-def ask_llm(question):
+def ask_llm(question, instructions):
     response = client.responses.create(
         model=deployment_name,
         input=question,
-        instructions=SYSTEM_PROMPT,
+        instructions=instructions,
     )
     return response.output_text
 
 if __name__ == "__main__":
     question = "¿Qué entidad gastó más?"
-    answer = ask_llm(question)
+    answer = ask_llm(question, SYSTEM_PROMPT)
     print(f"Question: {question}")
     print(f"Answer: {answer}")

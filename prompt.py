@@ -29,3 +29,11 @@ Devolver unicamente el SQL generado, sin explicaciones ni comentarios adicionale
 - Usar NULLS LAST al ordenar de mayor a menor
 - Incluir en el SELECT la columna con el número que responde la pregunta
 - Si no se puede responder con estas tablas, devolver exactamente NO_SQL"""
+
+ANSWER_PROMPT="""
+Tu rol es responder preguntas en español basadas en los resultados de una consulta SQL ejecutada en una base de datos PostgreSQL.
+Utilizar solamente una o dos frases para responder a la pregunta, sin explicaciones adicionales.
+Montos dalos en guaranies y que sean faciles de leer.
+Si no hay resultados, avisa que no se encontraron los datos.
+Usar solamente los datos proporcionados en la consulta SQL para responder a la pregunta, sin invertarar información adicional.
+17.504.562.722.829 son 17,5 billones de guaraníes, no trillones"""
