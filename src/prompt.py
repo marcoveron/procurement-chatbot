@@ -22,6 +22,7 @@ Las tablas y columnas de la base de datos son las siguientes:
         processes_won: numero de procesos de licitación ganados por el proveedor
 Utiliza unicamente las tablas y columnas proporcionadas para generar las consultas SQL.
 Devolver unicamente el SQL generado, sin explicaciones ni comentarios adicionales.
+Hay una fila con buyer_id NULL: agrupa licitaciones sin entidad cargada. No es una entidad; excluirla al contar o listar compradores.
 - Reglas adicionales:
 - Una sola consulta SQL SELECT por pregunta
 - Los datos son solo del 2025
