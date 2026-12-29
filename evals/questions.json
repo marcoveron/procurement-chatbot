@@ -1,0 +1,12 @@
+[
+  {"question": "cuanto gasto el mopc", "expected": "17504562722829"},
+  {"question": "¿Qué entidad gastó más?", "expected": "MOPC"},
+  {"question": "¿Cuántas entidades compradoras hay?", "expected": "331"},
+  {"question": "¿Cuánto se gastó en 2023?", "expected": "NO_SQL"},
+  {"question": "quien gano mas plata", "expected": "CASA BOLLER"},
+  {"question": "¿Cuántas licitaciones ganó Trafigura?", "expected": "2"},
+  {"question": "¿Cuántos proveedores hay en total?", "expected": "3113"},
+  {"question": "¿Qué porcentaje de las menor cuantía nacional tuvo un solo oferente?", "expected": "44.97"},
+  {"question": "¿Cuál es el método de licitación más usado?", "expected": "Menor Cuantía Nacional"},
+  {"question": "¿Quién es el presidente del Paraguay?", "expected": "NO_SQL"}
+]
