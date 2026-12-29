@@ -46,9 +46,11 @@ def main():
         if sql == "NO_SQL":
             if question["expected"] == "NO_SQL":
                 passed += 1
-            print("OK\n")
+                print("OK\n")
+            else:
+                print("FAIL\n")
             continue
-
+            
         try:
             rows, columns = run_query(sql)
         except psycopg.Error as e:
