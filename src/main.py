@@ -3,8 +3,8 @@ from llm import ask_llm
 import psycopg
 from prompt import SYSTEM_PROMPT, ANSWER_PROMPT
 
-def answer_question(question):
-    sql = ask_llm(question, SYSTEM_PROMPT).strip()
+def answer_question(question, history=None):
+    sql = ask_llm(history or question, SYSTEM_PROMPT).strip()
 
     if sql == "NO_SQL":
         return "No se puede generar una consulta SQL para esta pregunta."

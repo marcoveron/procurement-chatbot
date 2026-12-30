@@ -15,7 +15,7 @@ pregunta = st.chat_input("Ingrese su pregunta sobre licitaciones en español: ")
 if pregunta != None:
     st.chat_message("user").write(pregunta)
     st.session_state.messages.append({"role": "user", "content": pregunta})
-    respuesta = answer_question(pregunta)
+    respuesta = answer_question(pregunta, history=st.session_state.messages[-6:])
     st.chat_message("assistant").write(respuesta)
     st.session_state.messages.append({"role": "assistant", "content": respuesta})
 

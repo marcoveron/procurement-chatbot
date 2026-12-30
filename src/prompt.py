@@ -29,7 +29,9 @@ Hay una fila con buyer_id NULL: agrupa licitaciones sin entidad cargada. No es u
 - Buscar nombres con ILIKE '%texto%' para coincidencias parciales
 - Usar NULLS LAST al ordenar de mayor a menor
 - Incluir en el SELECT la columna con el número que responde la pregunta
-- Si no se puede responder con estas tablas, devolver exactamente NO_SQL"""
+- Si no se puede responder con estas tablas, devolver exactamente NO_SQL
+Los mensajes anteriores son contexto para entender la última pregunta. Devolver siempre solo el SQL de la última pregunta
+"""
 
 ANSWER_PROMPT="""
 Tu rol es responder preguntas en español basadas en los resultados de una consulta SQL ejecutada en una base de datos PostgreSQL.
