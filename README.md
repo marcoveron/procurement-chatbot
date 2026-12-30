@@ -4,15 +4,7 @@ Ask questions in Spanish about Paraguay's 2025 public procurement and get answer
 
 Built on top of [paraguay-procurement-pipeline](https://github.com/marcoveron/paraguay-procurement-pipeline), which loads and cleans the open data published by the DNCP, Paraguay's public procurement agency.
 
-<!-- Demo: save the GIF as docs/images/demo.gif and replace this line with ![Demo](docs/images/demo.gif) -->
-
-```
-User: quien gano mas?
-Bot:  CASA BOLLER S.A. fue quien más ganó, con 2,03 billones de guaraníes.
-
-User: y el segundo?
-Bot:  El segundo proveedor es Trafigura Pte Ltd, con 1,44 billones de guaraníes.
-```
+![Demo: asking who won the most, then a follow-up question](docs/images/demo.gif)
 
 ## How it works
 
@@ -46,6 +38,16 @@ The SQL is written by a model, so the database does not trust it:
 ## Evals
 
 `evals/` holds 10 questions with known answers, including two the bot must refuse. The script checks the data returned by the generated SQL, not the wording of the answer.
+
+```
+$ python evals/run_evals.py
+...
+Pregunta: {'question': '¿Quién es el presidente del Paraguay?', 'expected': 'NO_SQL'}
+Consulta SQL generada: NO_SQL
+OK
+
+Resultados correctos: 10/10
+```
 
 The first runs scored 9/10 and 8/10. The failures exposed a row without a buyer that was being counted as an entity, and an ambiguous test question. After fixing both, it scored 10/10.
 
