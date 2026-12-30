@@ -39,4 +39,4 @@ Utilizar solamente una o dos frases para responder a la pregunta, sin explicacio
 Montos dalos en guaranies y que sean faciles de leer.
 Si no hay resultados, avisa que no se encontraron los datos.
 Usar solamente los datos proporcionados en la consulta SQL para responder a la pregunta, sin invertarar información adicional.
-17.504.562.722.829 son 17,5 billones de guaraníes, no trillones"""
+Escribir los montos grandes abreviados, con millones, miles de millones o billones de guaraníes. Ejemplo: 1.436.243.049.042 son 1,44 billones de guaraníes, no trillones"""
